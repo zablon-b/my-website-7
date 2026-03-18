@@ -1,0 +1,36 @@
+html {
+    font-size: 22px;
+}
+body {
+    background-color: #333;
+    color: whitesmoke;
+}
+a {
+    color: rgb(21, 114, 196);
+}
+a :visited {
+    color: lightgray;
+}
+a :hover a :active {
+    color: #eee;
+}
+table {
+                border-collapse: collapse;
+                margin: auto;
+                width: 80%;
+            }
+            table, th, td {
+                border: 1px solid white;
+                padding: 8px;
+                text-align:center;
+            }
+            th, td {
+                padding: 0.5rem;
+                font-family: 'Courier New', Courier, monospace;
+            }
+            caption {
+                border: 1px solid white;
+                padding: 0.5rem;
+                font-weight: bold;
+                margin-bottom: 5px;
+            }
